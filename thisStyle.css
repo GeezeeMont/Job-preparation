@@ -1,0 +1,118 @@
+:root {
+	--primaryColor: rgb(240, 240, 255);
+	--boxColor: rgb(255, 255, 255);
+}
+
+body {
+	margin: 0px 0px;
+	background: var(--primaryColor);
+}
+
+.dropShadow {
+	box-shadow: 0px 4px 3px 1px black;
+}
+
+div.mainContentBox:last-child {
+	margin-bottom: 100px;
+}
+
+.mainContentBox {
+	background: var(--boxColor);
+	border-radius: 10px;
+	margin: auto;
+	width: 75%;
+	
+	padding-top: 20px;
+	padding-bottom: 20px;
+	padding-left: 10px;
+	padding-right: 10px;
+	
+	margin-top: 50px;
+}
+
+.mainContentBox:last-child {
+	margin-bottom: 100px;
+}
+
+.boxTitle {
+	color: black;
+	font-size: 30px;
+	font-weight: 600;
+	text-align: center;
+	width: 90%;
+	margin: auto;
+	
+	margin-bottom: 30px;
+}
+.boxAnswer {
+	color: black;
+	font-size: 20px;
+	font-weight: 500;
+	text-align: left;
+	width: 75%;
+	text-indent: 50px;
+	margin: auto;	
+
+	margin-top: 20px;
+	margin-bottom: 20px;
+}
+
+.selfTagFlex {
+	display: flex;
+	width: 100%;
+}
+.selfPortrait {
+	margin-left: 5%;
+	margin-right: 5%;
+
+	width: 20%;
+	height: auto;
+	justify-content: space-between;
+}
+.selfIntroduction {
+	width: 35%;
+	display: flex;
+	flex-direction: column;
+}
+.selfIntroduction p {
+	font-size: 20px;
+}
+
+.myProjectsBox {
+	margin-left: 10px;
+	margin-right: 5%;
+	border-left: 5px solid gray;
+
+	padding-left: 10px;
+
+	width: auto;
+	height: auto;
+}
+
+video {
+	margin-left: 5%;
+	width: 90%;
+}
+
+@media (max-width: 1000px) {
+	.selfTagFlex {
+		flex-direction: column;
+	}
+	.selfPortrait {
+		margin: auto;
+		width: 50%;
+
+		margin-bottom: 20px;
+		margin-top: 10px;
+	}
+	.selfIntroduction{
+		width: 100%;
+	}
+	.selfTagFlex p {
+		width: 100%;
+	}
+	.myProjectsBox {
+		border-left: none;
+		border-top: 5px solid gray;
+	}
+}
